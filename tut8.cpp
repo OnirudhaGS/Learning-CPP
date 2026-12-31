@@ -5,6 +5,15 @@ int main()
     int age;
     cout << "Enter your age= " << endl;
     cin >> age;
+    switch (age)
+    {
+    case 13:
+        cout << "tui akn ja giya moira ja tui baiccha thakbi na mc" << endl;
+        break;
+
+    default:
+        break;
+    }
     if (0 >= age)
     {
         cout << "u r not born yet bby" << endl;
@@ -22,5 +31,6 @@ int main()
     {
         cout << "U r welcome" << endl;
     }
+
     return 0;
 }
